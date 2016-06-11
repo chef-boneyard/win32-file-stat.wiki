@@ -38,7 +38,7 @@ This method is partially implemented in core Ruby, but everything is either "fil
 
 ### File::Stat#ino
 
-This method is unimplemented in core Ruby and always returns 0. Using the win32-file-stat gem, it will instead return the file index identifier, which we felt was a good analogue.
+This method is unimplemented in core Ruby and always returns 0. Using the win32-file-stat gem, it will instead return the file's unique index identifier, which we felt was a pretty good analogue.
 
 ### File::Stat#pipe?
 
