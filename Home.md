@@ -49,9 +49,17 @@ In addition, it accepts an optional boolean argument that, if true, will return 
     File::Stat.new("README").uid       # => 501
     File::Stat.new("README").uid(true) # => "S-1-5-21-11112222333-12345-6789-501"
 
+### File::Stat#grpowned?
+
+This method is unimplemented in core Ruby and always returns true. Using the win32-file-stat gem, it will actually check the SID of the file versus the SID of the current process. Only if the file's SID matches the group SID does it return true.
+
 ### File::Stat#ino
 
 This method is unimplemented in core Ruby and always returns 0. Using the win32-file-stat gem, it will instead return the file's unique index identifier, which we felt was a pretty good analogue.
+
+### File::Stat#owned?
+
+This method is unimplemented in core Ruby and always returns true. Using the win32-file-stat gem, it will actually check the SID of the file versus the SID of the current process. Only if they match does it return true.
 
 ### File::Stat#pipe?
 
