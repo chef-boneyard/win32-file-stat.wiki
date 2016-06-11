@@ -36,6 +36,10 @@ This method is unimplemented in core Ruby and always returns false. Using the wi
 
 This method is partially implemented in core Ruby, but everything is either "file" and "directory". Using the win32-file-stat gem, it also distinguishes "characterSpecial", "blockSpecial", and "socket".
 
+### File::Stat#gid
+
+This method is unimplemented in core Ruby and always returns 0. Using the win32-file-stat it returns the relative group ID of the security identifier, i.e. the RID of the SID.
+
 ### File::Stat#ino
 
 This method is unimplemented in core Ruby and always returns 0. Using the win32-file-stat gem, it will instead return the file's unique index identifier, which we felt was a pretty good analogue.
@@ -56,4 +60,4 @@ For now, we have left our implementation in.
 
 ### File::Stat#uid
 
-This method is unimplemented in core Ruby and always returns 0. Using the win32-file-stat it returns the relative ID of the security identifier, i.e. the RID of the SID.
+This method is unimplemented in core Ruby and always returns 0. Using the win32-file-stat it returns the relative user ID of the security identifier, i.e. the RID of the SID.
