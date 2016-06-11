@@ -57,6 +57,10 @@ This method is unimplemented in core Ruby and always returns true. Using the win
 
 This method is unimplemented in core Ruby and always returns 0. Using the win32-file-stat gem, it will instead return the file's unique index identifier, which we felt was a pretty good analogue.
 
+### File::Stat#inspect
+
+This was redefined to properly include the information from the redefined methods, as well as the File::Stat#streams method.
+
 ### File::Stat#owned?
 
 This method is unimplemented in core Ruby and always returns true. Using the win32-file-stat gem, it will actually check the user SID of the file versus the SID of the current process. Only if they match does it return true.
@@ -64,6 +68,10 @@ This method is unimplemented in core Ruby and always returns true. Using the win
 ### File::Stat#pipe?
 
 This method is unimplemented in core Ruby and always returns false. Using the win32-file-stat gem it returns true only if it's actually a pipe.
+
+### File::Stat#pretty_print
+
+This method was redefined so that the `pp` library would properly print the output of the updated File::Stat object.
 
 ### File::Stat#socket?
 
