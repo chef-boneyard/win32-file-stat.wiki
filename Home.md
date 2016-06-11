@@ -32,3 +32,7 @@ This method is unimplemented in core Ruby. Using the win32-file-stat gem it is s
 
 This method is unimplemented in core Ruby and always returns false. Using the win32-file-stat gem it returns true if the file is a "normal" file and not a directory or reparse point.
 
+### File::Stat#ftype
+
+This method is implemented in core Ruby, but really only distinguishes between "file" and "directory". Using the win32-file-stat gem, it also handles "characterSpecial", "blockSpecial", and "socket".
+
