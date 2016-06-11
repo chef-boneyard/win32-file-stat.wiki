@@ -4,7 +4,7 @@ The win32-file-stat gem redefines several core File::Stat methods so that they w
 
 ## Caveats
 
-Generally speaking you should not require this gem directly, but instead `require "win32-file"` instead, since most external libraries use the pass-through methods of the File class rather than File::Stat directly, e.g. File.blksize instead of File::Stat#blksize. Failure to follow this advice could lead to unexpected errors.
+Generally speaking you should not require this gem directly, but should `require "win32-file"` instead, which in turn will load this library. This is because most external libraries use the pass-through methods of the File class rather than File::Stat directly, e.g. File.blksize instead of File::Stat#blksize. Failure to follow this advice could lead to unexpected errors.
 
 ## Redefined Methods 
 
