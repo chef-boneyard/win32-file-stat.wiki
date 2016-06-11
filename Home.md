@@ -65,3 +65,10 @@ For now, we have left our implementation in.
 This method is unimplemented in core Ruby and always returns 0. Using the win32-file-stat it returns the relative user ID of the security identifier, i.e. the RID of the SID.
 
 In addition, it accepts an optional boolean argument that, if true, will return the full SID.
+
+    # MRI
+    File::Stat.new("README") # => 0
+
+    # win32-file-stat
+    File::Stat.new("README").uid       # => 1001
+    File::Stat.new("README").uid(true) # => "S-1-5-21-11112222333-12345-6789-1001"
