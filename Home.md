@@ -14,8 +14,16 @@ This method is unimplemented in core Ruby and returns nil. Using the win32-file-
 
 ### File::Stat#blockdev?
 
-This method is unimplemented in core Ruby and returns false. Using the win32-file-stat gem it returns true for ramdisks, removable drives and cd/dvd drives.
+This method is unimplemented in core Ruby and always returns false. Using the win32-file-stat gem it returns true for ramdisks, removable drives and cd/dvd drives.
 
 ### File::Stat#blocks
 
-This method is unimplemented in core Ruby and returns nil. Using the win32-file-stat gem it returns the number of blocks based on the `File::Stat#blksize` method above.
+This method is unimplemented in core Ruby and returns nil. Using the win32-file-stat gem it returns the number of blocks consumed by the file based on the `File::Stat#blksize` method above.
+
+### File::Stat#executable?
+
+This method is unimplemented in core Ruby and always returns true. Using the win32-file-stat gem it only returns true for .com, .bat, .cmd and .exe files.
+
+### File::Stat#executable_real?
+
+This method is unimplemented in core Ruby. Using the win32-file-stat gem it is simply an alias for `File::Stat#executable?` above.
