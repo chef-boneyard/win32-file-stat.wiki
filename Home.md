@@ -106,6 +106,6 @@ In addition, it accepts an optional boolean argument that, if true, will return 
 
 ### File::Stat#streams
 
-Returns an array of alternate data streams for the given file.
+Returns an array of data streams for the given file, including the default $DATA stream.
 
     File::Stat.new("README").streams # => ["::$DATA"]
