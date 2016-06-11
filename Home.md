@@ -11,3 +11,11 @@ This method is unimplemented in core Ruby and returns nil. Using the win32-file-
 
     # win32-file-stat
     File::Stat.new("C:\\").blksize # => 4096
+
+### File::Stat#blockdev?
+
+This method is unimplemented in core Ruby and returns false. Using the win32-file-stat gem it returns true for ramdisks, removable drives and cd/dvd drives.
+
+### File::Stat#blocks
+
+This method is unimplemented in core Ruby and returns nil. Using the win32-file-stat gem it returns the number of blocks based on the `File::Stat#blksize` method above.
