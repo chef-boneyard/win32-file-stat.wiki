@@ -47,3 +47,9 @@ This method is unimplemented in core Ruby and always returns false. Using the wi
 ### File::Stat#socket?
 
 This method is unimplemented in core Ruby and always returns false. Using the win32-file-stat gem it returns true only if it's actually a socket.
+
+### File::Stat#symlink?
+
+This method was unimplemented in core Ruby until Ruby 2.3.x. Even then, it is still buggy since it treats reparse points as symlinks. See https://bugs.ruby-lang.org/issues/11478 for details.
+
+For now, we have left our implementation in.
