@@ -34,5 +34,12 @@ This method is unimplemented in core Ruby and always returns false. Using the wi
 
 ### File::Stat#ftype
 
-This method is implemented in core Ruby, but really only distinguishes between "file" and "directory". Using the win32-file-stat gem, it also handles "characterSpecial", "blockSpecial", and "socket".
+This method is partially implemented in core Ruby, but everything is either "file" and "directory". Using the win32-file-stat gem, it also distinguishes "characterSpecial", "blockSpecial", and "socket".
 
+### File::Stat#pipe?
+
+This method is unimplemented in core Ruby and always returns false. Using the win32-file-stat gem it returns true only if it's actually a pipe.
+
+### File::Stat#socket?
+
+This method is unimplemented in core Ruby and always returns false. Using the win32-file-stat gem it returns true only if it's actually a socket.
