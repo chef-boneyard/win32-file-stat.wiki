@@ -27,3 +27,8 @@ This method is unimplemented in core Ruby and always returns true. Using the win
 ### File::Stat#executable_real?
 
 This method is unimplemented in core Ruby. Using the win32-file-stat gem it is simply an alias for `File::Stat#executable?` above.
+
+### File::Stat#file?
+
+This method is unimplemented in core Ruby and always returns false. Using the win32-file-stat gem it returns true if the file is a "normal" file and not a directory or reparse point.
+
