@@ -36,6 +36,10 @@ This method is unimplemented in core Ruby and always returns false. Using the wi
 
 This method is partially implemented in core Ruby, but everything is either "file" and "directory". Using the win32-file-stat gem, it also distinguishes "characterSpecial", "blockSpecial", and "socket".
 
+### File::Stat#ino
+
+This method is unimplemented in core Ruby and always returns 0. Using the win32-file-stat gem, it will instead return the file index identifier, which we felt was a good analogue.
+
 ### File::Stat#pipe?
 
 This method is unimplemented in core Ruby and always returns false. Using the win32-file-stat gem it returns true only if it's actually a pipe.
