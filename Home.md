@@ -79,6 +79,12 @@ This method is unimplemented in core Ruby and always returns false. Using the wi
 
 This method was redefined so that the `pp` library would properly print the output of the updated File::Stat object.
 
+### File::Stat#rdev
+
+Prior to Ruby 2.2.x this method was a synonym for File::Stat#dev, and so it was redefined to return the volume serial number.
+
+For Ruby 2.2 or later this method behaves identically, and so our custom method will eventually be removed.
+
 ### File::Stat#socket?
 
 This method is unimplemented in core Ruby and always returns false. Using the win32-file-stat gem it returns true only if it's actually a socket.
