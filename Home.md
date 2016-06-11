@@ -101,3 +101,11 @@ In addition, it accepts an optional boolean argument that, if true, will return 
     # win32-file-stat
     File::Stat.new("README").uid       # => 1001
     File::Stat.new("README").uid(true) # => "S-1-5-21-11112222333-12345-6789-1001"
+
+## New Methods
+
+### File::Stat#streams
+
+Returns an array of alternate data streams for the given file.
+
+    File::Stat.new("README").streams # => ["::$DATA"]
