@@ -42,6 +42,13 @@ This method is unimplemented in core Ruby and always returns 0. Using the win32-
 
 In addition, it accepts an optional boolean argument that, if true, will return the full SID.
 
+    # MRI
+    File::Stat.new("README") # => 0
+
+    # win32-file-stat
+    File::Stat.new("README").uid       # => 501
+    File::Stat.new("README").uid(true) # => "S-1-5-21-11112222333-12345-6789-501"
+
 ### File::Stat#ino
 
 This method is unimplemented in core Ruby and always returns 0. Using the win32-file-stat gem, it will instead return the file's unique index identifier, which we felt was a pretty good analogue.
