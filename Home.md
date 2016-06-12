@@ -1,6 +1,6 @@
 ## The win32-file-stat gem
 
-The win32-file-stat gem redefines several core File::Stat methods so that they work (or work properly) on MS Windows. 
+The win32-file-stat gem redefines several core File::Stat methods so that they work (or work properly) on MS Windows. It also adds one new method.
 
 ## Caveats
 
