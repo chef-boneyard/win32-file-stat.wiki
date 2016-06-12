@@ -52,8 +52,8 @@ In addition, it accepts an optional boolean argument that, if true, will return 
     File::Stat.new("README") # => 0
 
     # win32-file-stat
-    File::Stat.new("README").uid       # => 501
-    File::Stat.new("README").uid(true) # => "S-1-5-21-11112222333-12345-6789-501"
+    File::Stat.new("README").gid       # => 501
+    File::Stat.new("README").gid(true) # => "S-1-5-21-11112222333-12345-6789-501"
 
 ### File::Stat#grpowned?
 
